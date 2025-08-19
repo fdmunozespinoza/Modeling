@@ -1,0 +1,10 @@
+GEN_ID,BUS_ID,TYPE,HEAT_RATE,FUEL_COST,INSTALLED_CAP
+A_Wind,A,Wind,0,0,500
+B_Wind,B,Wind,0,0,500
+A_Solar,A,Solar,0,0,1000
+B_Solar,B,Solar,0,0,1000
+C_Solar,C,Solar,0,0,1000
+A_NG,A,NG,7,8,5000
+B_Hydro,B,Hydro,0,0,200
+
+
